@@ -1,0 +1,4 @@
+[submodule "cores"]
+	path = cores
+	url = git@gitlab.tuoitre.com.vn:erp/base.git
+	branch = refactoring

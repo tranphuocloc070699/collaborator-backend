@@ -1,0 +1,89 @@
+[tool.poetry]
+name = "collaborator-be"
+version = "0.1.0"
+description = ""
+authors = ["Phú Đăng <phudang@tuoitre.com.vn>"]
+license = "MIT"
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.group.dev.dependencies]
+black = "^24.4.2"         # Using a recent stable version
+ruff = "^0.5.0"           # Using a recent stable version
+pytest = "^8.2.2"         # Using a recent stable version
+pytest-asyncio = "^1.1.0"
+pytest-timeout = "^2.4.0"
+vulture = "^2.14"
+deptry = "^0.23.1"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+python_files = "test_*.py"
+python_classes = "Test*"
+python_functions = "test_*"
+
+[tool.poetry.dependencies]
+python = ">=3.10, <4.0"
+fastapi = ">=0.116.1,<0.117.0"
+uvicorn = { extras = ["standard"], version = ">=0.35.0,<0.36.0" }
+sqlalchemy = ">=2.0.42,<3.0.0"
+psycopg2-binary = ">=2.9.10,<3.0.0"
+alembic = ">=1.16.4,<2.0.0"
+python-dotenv = ">=1.1.1,<2.0.0"
+pandas = ">=2.3.1,<3.0.0"
+pydantic-settings = "^2.10.1"
+asyncpg = "^0.30.0"
+openpyxl = "^3.1.2"
+xlsxwriter = "^3.2.0"
+celery = "^5.5.3"
+redis = "^6.2.0"
+python-multipart = "^0.0.20"
+greenlet = "^3.2.3"
+asgiref = "^3.9.1"
+pytest = "^8.4.1"
+pytest-asyncio = "^1.1.0"
+httpx = "^0.23.1"
+aiosqlite = "^0.21.0"
+pyjwt = "^2.10.1"
+aio-pika = "^9.5.5"
+python-decouple = "^3.8"
+unidecode = "^1.4.0"
+cryptography = "^45.0.5"
+python-jose = "^3.5.0"
+aioitertools = "^0.12.0"
+faker = "^37.5.3"
+xlrd = "^2.0.2"
+psutil = "^7.0.0"
+
+# --- Các cấu hình cho tool khác bạn có thể thêm lại ở đây ---
+aiocache = "^0.12.3"
+aioredis = "^2.0.1"
+pymysql = "^1.1.1"
+pytest-json-report = "^1.5.0"
+pytest-sugar = "^1.1.1"
+pytest-clarity = "^1.0.1"
+aiomysql = "^0.2.0"
+asyncmy = "^0.2.10"
+[tool.ruff]
+target-version = "py310"
+line-length = 88
+fix = true
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "UP", "B", "C4"]
+# Thêm "B008" vào đây để bỏ qua cảnh báo về Depends()
+ignore = ["B008", "UP037"]
+
+[tool.ruff.format]
+quote-style = "double"
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_ignores = true
+disallow_untyped_defs = true

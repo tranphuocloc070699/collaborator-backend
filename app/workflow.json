@@ -1,0 +1,81 @@
+{
+    "id": 1,
+    "document_type_id": 1,
+    "steps": [
+        {
+            "step_id": 1,
+            "name": "Tạo đề xuất CTV chuyên gia",
+            "is_first": true,
+            "targets": [
+                {
+                    "type": "self"
+                }
+            ],
+            "outputs": [
+                {
+                    "name": "output_pass",
+                    "pass": 2
+                }
+            ],
+            "pass_step_id": 2
+        },
+        {
+            "step_id": 2,
+            "name": "Trưởng phòng xem & sửa thông tin",
+            "description": "Trưởng phòng xem & sửa thông tin",
+            "is_first": false,
+            "targets": [
+                {
+                    "type": "department",
+                    "position_name": "Trưởng phòng",
+                    "identifier": "TPPB",
+                    "level": "100"
+                }
+            ],
+            "outputs": [
+                {
+                    "name": "output_pass",
+                    "pass": 3
+                }
+            ],
+            "pass_step_id": "3"
+        },
+        {
+            "step_id": 3,
+            "name": "Chị Lệ xem & sửa thông tin",
+            "description": " Lệ xem & sửa thông tin",
+            "is_first": false,
+            "targets": [
+                {
+                    "type": "trinh-thi-le"
+                }
+            ],
+            "outputs": [
+                {
+                    "name": "output_pass",
+                    "pass": 4
+                }
+            ],
+            "pass_step_id": "4"
+        },
+        {
+            "step_id": 4,
+            "name": "Ban biên tập xem & sửa thông tin",
+            "description": "Ban biên tập xem & sửa thông tin",
+            "is_first": false,
+            "targets": [
+                {
+                    "type": "department",
+                    "department_name": "Ban Biên Tập"
+                }
+            ],
+            "outputs": [
+                {
+                    "name": "output_pass",
+                    "pass": null
+                }
+            ],
+            "pass_step_id": null
+        }
+    ]
+}

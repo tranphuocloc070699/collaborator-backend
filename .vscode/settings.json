@@ -1,0 +1,48 @@
+{
+    // --- Thiết lập chính cho trình soạn thảo ---
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+        "source.fixAll.ruff": "explicit",
+        "source.organizeImports.ruff": "explicit"
+    },
+    // --- Thiết lập cho file Python ---
+    "[python]": {
+        "editor.defaultFormatter": "charliermarsh.ruff"
+    },
+    // --- Ẩn các file/thư mục không cần thiết ---
+    "files.exclude": {
+        "**/.git": true,
+        "**/.venv": true,
+        "**/.pytest_cache": true,
+        "**/__pycache__": true,
+        "**/.mypy_cache": true
+    },
+    "python.analysis.packageIndexDepths": [
+        {
+            "name": "sqlalchemy",
+            "depth": 4,
+            "includeAllSymbols": true
+        },
+        {
+            "name": "fastapi",
+            "depth": 4,
+            "includeAllSymbols": true
+        },
+        {
+            "name": "cores",
+            "depth": 4,
+            "includeAllSymbols": true
+        }
+    ],
+    "python.analysis.extraPaths": [
+        "./",
+    ],
+    "python.languageServer": "Pylance",
+    "python.analysis.autoImportCompletions": true,
+    "python.analysis.autoSearchPaths": true,
+    "python.analysis.importFormat": "absolute",
+    "windsurfPyright.disableLanguageServices": true,
+    "trae.tab.enableRename": false,
+    "trae.tab.enableAutoImport": false,
+    "chatgpt.openOnStartup": true
+}

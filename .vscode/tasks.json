@@ -1,0 +1,62 @@
+// {
+//   "version": "2.0.0",
+//   "tasks": [
+//     // --- CỬA SỔ 1: TERMINAL TƯƠNG TÁC (KHÔNG BỊ ĐÓNG) ---
+//     {
+//       "label": "Interactive Shell",
+//       "type": "shell",
+//       // Quan trọng: Không có "command" sẽ tạo ra một shell trống, tương tác
+//       "command": "",
+//       "problemMatcher": [],
+//       "presentation": {
+//         // Cùng group để tạo layout split
+//         "group": "main-layout"
+//       }
+//     },
+//     // --- CỬA SỔ 2: XEM DEBUG LOG (CHỈ ĐỂ XEM) ---
+//     {
+//       "label": "Watch Debug Log",
+//       "type": "shell",
+//       "command": "touch log/debug.log && tail -f log/debug.log",
+//       "isBackground": true,
+//       "problemMatcher": [],
+//       "presentation": {
+//         "group": "main-layout"
+//       }
+//     },
+//     {
+//       "label": "Watch Debug Log 2",
+//       "type": "shell",
+//       "command": "touch log/debug.log && tail -f log/debug.log",
+//       "isBackground": true,
+//       "problemMatcher": [],
+//       "presentation": {
+//         "group": "main-layout"
+//       }
+//     },
+//     // --- CỬA SỔ 3: XEM ERROR LOG (CHỈ ĐỂ XEM) ---
+//     {
+//       "label": "Watch Error Log",
+//       "type": "shell",
+//       "command": "touch log/error.log && tail -f log/error.log",
+//       "isBackground": true,
+//       "problemMatcher": [],
+//       "presentation": {
+//         "group": "main-layout"
+//       }
+//     },
+//     // --- TASK CHA: TỰ ĐỘNG CHẠY TẤT CẢ ---
+//     {
+//       "label": "Start Terminals",
+//       "dependsOn": [
+//         // "Interactive Shell",
+//         "Watch Debug Log",
+//         // "Watch Debug Log 2",
+//         // "Watch Error Log"
+//       ],
+//       "runOptions": {
+//         "runOn": "folderOpen"
+//       }
+//     }
+//   ]
+// }

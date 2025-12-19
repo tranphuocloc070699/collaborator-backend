@@ -1,0 +1,15 @@
+version: '3.8'
+services:
+  mysql_test:
+    image: mysql:8.0
+    container_name: collaborator_mysql_test
+    environment:
+      MYSQL_ROOT_PASSWORD: ZGItZGV2LXJvb3Q
+      MYSQL_DATABASE: test_collaborator
+    ports:
+      - "3307:3306" # Chạy test trên port 3307 để tránh xung đột
+    tmpfs:
+      - /var/lib/mysql # Mount data vào RAM
+    command:
+      - '--innodb_flush_log_at_trx_commit=2'
+      - '--sync_binlog=0'
